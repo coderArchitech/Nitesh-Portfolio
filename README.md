@@ -8,7 +8,7 @@ Personal site for Nitesh Kumar, engineering leader targeting Engineering Manager
 - **How I lead:** people and hiring, delivery, reliability, developer productivity and AI
 - **Impact:** selected outcomes in numbers
 - **Experience:** recent manager roles split into leadership and engineering work, with earlier roles in brief
-- **Personal projects:** [Sidekick](https://github.com/coderArchitech/Sidekick) and [Flipbook](https://github.com/coderArchitech/flipbook)
+- **Personal projects:** [Sidekick](https://github.com/coderArchitech/Sidekick) and [Flipbook](https://github.com/coderArchitech/flipbook) as featured cards; [HeliumUI](https://github.com/coderArchitech/heliumui) and [Job Assistant](https://github.com/coderArchitech/job-assistant) as compact cards; links to [all projects on GitHub](https://github.com/coderArchitech?tab=repositories)
 - **Skills:** six engineering-leadership areas first (people, delivery, technical leadership, operations, stakeholders, culture and productivity), then technical depth
 - **Education and contact**
 
