@@ -376,6 +376,52 @@ html:not(.js) .rotator em:not(.on){display:none}
 .stack span:hover{background:var(--accent-soft);color:var(--accent)}
 .project-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
 
+/* Header link to GitHub */
+.gh-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14.5px;font-weight:500;color:var(--ink);
+  padding-bottom:2px;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 1.5px no-repeat;transition:background-size .4s var(--ease),color .2s}
+.gh-link:hover{background-size:100% 1.5px;color:var(--accent)}
+.gh-link svg{width:16px;height:16px}
+.gh-link .arr{width:14px;height:14px;transition:transform .3s var(--ease)}
+.gh-link:hover .arr{transform:translate(2px,-2px)}
+
+/* Compact project cards */
+.mini-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+@media (max-width:900px){.mini-projects{grid-template-columns:1fr}}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.mini-media{position:relative;height:230px;overflow:hidden;border-bottom:1px solid var(--line);border-radius:20px 20px 0 0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mini-body{padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px;flex:1}
+.mini h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.4vw,40px);line-height:1;letter-spacing:-.015em}
+.mini .project-tagline{margin-top:-4px}
+.mini .project-links{margin-top:auto}
+.tag.wip{gap:6px;background:color-mix(in srgb,var(--good) 12%,transparent);color:var(--good);border-color:transparent}
+.tag.wip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:blink 2s ease-in-out infinite}
+.media-job{background:#fff;padding:14px}
+.media-job img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;transition:transform .7s var(--ease)}
+.mini:hover .media-job img{transform:scale(1.03)}
+.media-helium{background:radial-gradient(90% 120% at 50% 0%,#1d2a52 0%,#10131c 55%,#0b0c10 100%);color:#e9ecf5;gap:0;padding:20px}
+.helium-tag{font-family:var(--mono);font-size:clamp(22px,2.6vw,30px);padding:8px 18px;border-radius:12px;background:rgba(138,162,255,.14);
+  border:1px solid rgba(138,162,255,.45);color:#b9c8ff;box-shadow:0 0 40px rgba(138,162,255,.25)}
+.helium-lines{width:min(78%,360px);height:26px;border:1px solid rgba(233,236,245,.22);border-bottom:0;border-radius:10px 10px 0 0;margin-top:14px}
+.helium-fw{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:-1px}
+.helium-fw span{font-size:12.5px;padding:5px 11px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(233,236,245,.18);
+  transition:background .3s,border-color .3s,color .3s}
+.helium-budget{margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:rgba(233,236,245,.6);text-align:center}
+.mini:hover .helium-fw span{border-color:rgba(138,162,255,.5)}
+.mini:hover .helium-fw span:nth-child(1){transition-delay:0s}
+.mini:hover .helium-fw span:nth-child(2){transition-delay:.06s}
+.mini:hover .helium-fw span:nth-child(3){transition-delay:.12s}
+.mini:hover .helium-fw span:nth-child(4){transition-delay:.18s}
+.mini:hover .helium-fw span:nth-child(5){transition-delay:.24s}
+
+/* See all projects */
+.more-projects{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:28px;
+  padding:clamp(22px,3vw,32px) clamp(22px,3vw,36px);background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.more-projects .eyebrow{margin-bottom:8px}
+.more-projects h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.05;margin-bottom:6px}
+.more-projects p{color:var(--muted);font-size:15px;max-width:52ch}
+@media (max-width:520px){.more-projects .btn{width:100%;justify-content:center}}
+
 /* Lightbox */
 .lightbox{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;background:rgba(8,9,12,.82);
   backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;cursor:zoom-out}
@@ -810,7 +856,10 @@ footer{padding:32px 0 40px;border-top:1px solid var(--line);font-size:13px;color
         <div class="eyebrow ln">04 &middot; Personal projects</div>
         <h2 class="h2">Built end to end, run like a team product</h2>
       </div>
-      <p class="reveal">I keep my hands-on skills current by shipping complete products. Each one has the same process I expect from a team: a PRD, design docs, decision records, CI and tests at every level.</p>
+      <div class="reveal">
+        <p>I keep my hands-on skills current by shipping complete products. Each one has the same process I expect from a team: a PRD, design docs, decision records, CI and tests at every level.</p>
+        <a class="gh-link" href="https://github.com/coderArchitech?tab=repositories" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg>Browse all my projects on GitHub<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
 
     <!-- SIDEKICK -->
@@ -873,6 +922,68 @@ footer{padding:32px 0 40px;border-top:1px solid var(--line);font-size:13px;color
         </div>
       </div>
     </article>
+
+    <div class="mini-projects">
+      <!-- HELIUMUI -->
+      <article class="mini spot reveal" id="heliumui">
+        <div class="mini-media media-helium" aria-hidden="true">
+          <div class="helium-tag">&lt;ui-*&gt;</div>
+          <div class="helium-lines"></div>
+          <div class="helium-fw"><span>React</span><span>Angular</span><span>Vue</span><span>Svelte</span><span>HTML</span></div>
+          <div class="helium-budget">Size budgets in CI: &le; 7 KB shared runtime &middot; &le; 45 KB all P0 components</div>
+        </div>
+        <div class="mini-body">
+          <div class="project-kicker"><span class="tag accent">Component library</span><span class="tag">Web Components</span><span class="tag wip">In progress</span></div>
+          <h3>HeliumUI</h3>
+          <p class="project-tagline">A lightweight, framework-agnostic component library for B2B web apps.</p>
+          <p class="project-desc">Native Web Components built with Lit, so one codebase works in React, Angular, Vue, Svelte and plain HTML. Thin framework adapters are generated from the Custom Elements Manifest.</p>
+          <ul class="project-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Performance budgets:</b> size limits per bundle checked on every pull request</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Accessible and themeable:</b> WCAG 2.2 AA target, form-associated controls, design tokens for brand, dark mode and density</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Planned scope:</b> 58 components for v1.0, including a virtualized data grid</li>
+          </ul>
+          <p class="lead-note"><b>How it's built:</b> PRD, TDD and 7 ADRs; a Turborepo monorepo (core, components, tokens, icons, codegen); real-browser tests with Vitest and Playwright. Phase 0 platform work: 24 of 45 tasks done.</p>
+          <div class="stack"><span>TypeScript</span><span>Lit</span><span>Web Components</span><span>Turborepo</span><span>Vitest</span><span>Playwright</span></div>
+          <div class="project-links">
+            <a class="btn btn-primary btn-sm" href="https://github.com/coderArchitech/heliumui" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg> View on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- JOB ASSISTANT -->
+      <article class="mini spot reveal" id="job-assistant">
+        <div class="mini-media media-job">
+          <img src="assets/projects/job-assistant-pipeline.webp" width="1344" height="696" loading="lazy" alt="Job Assistant pipeline: background discover, score and tailor steps, then a foreground apply session where the user taps Submit"/>
+        </div>
+        <div class="mini-body">
+          <div class="project-kicker"><span class="tag accent">Android app</span><span class="tag">AI agent</span><span class="tag wip">In progress</span></div>
+          <h3>Job Assistant</h3>
+          <p class="project-tagline">An Android agent that finds, scores and applies to jobs, with you approving each step.</p>
+          <p class="project-desc">It runs on your own Claude or OpenAI key and keeps credentials on the phone. Background runs discover, score and tailor; applying happens on screen, and it stops before submit by default.</p>
+          <ul class="project-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Agent pipeline:</b> discover, score, tailor, apply, outreach and a daily report, with WorkManager and a foreground service</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Cost-aware scoring:</b> hard filters first, then embeddings, then structured LLM scoring</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Safe by default:</b> Keystore-encrypted secrets, SMS OTP without READ_SMS, daily caps, no CAPTCHA bypass</li>
+          </ul>
+          <p class="lead-note"><b>How it's built:</b> PRD, technical design and a 103-task plan (34 done); multi-module Kotlin with 77 test files; CI on Android 10 to 16 emulators; Claude Code agents and skills.</p>
+          <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Hilt</span><span>Room</span><span>WorkManager</span><span>Tink</span></div>
+          <div class="project-links">
+            <a class="btn btn-primary btn-sm" href="https://github.com/coderArchitech/job-assistant" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg> View on GitHub</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/coderArchitech/job-assistant/blob/main/docs/TECHNICAL_DESIGN.md" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg> Technical design</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- MORE ON GITHUB -->
+    <div class="more-projects spot reveal">
+      <div>
+        <div class="eyebrow">More on GitHub</div>
+        <h3>See all my projects</h3>
+        <p>The full source of every project above, plus architecture samples and earlier work.</p>
+      </div>
+      <a class="btn btn-primary" href="https://github.com/coderArchitech?tab=repositories" target="_blank" rel="noopener" data-magnetic><svg aria-hidden="true"><use href="#i-gh"/></svg> github.com/coderArchitech <svg class="nudge-ne" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -1261,7 +1372,7 @@ footer{padding:32px 0 40px;border-top:1px solid var(--line);font-size:13px;color
     lb.classList.remove('open');
     if (lastFocus) lastFocus.focus();
   }
-  each('.project-media img', function (img) {
+  each('.project-media img, .media-job img', function (img) {
     img.style.cursor = 'zoom-in';
     img.setAttribute('tabindex', '0');
     img.setAttribute('role', 'button');
