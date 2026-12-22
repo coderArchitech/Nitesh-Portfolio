@@ -6,7 +6,7 @@ from content import NAME, CONTACT, EDUCATION, EARLIER
 HEADLINE = "Engineering Leader | People Manager & Hands-on Architect | Platform, Developer Productivity & AI"
 
 SUMMARY = (
-    "Engineering leader with **10+ years** in customer-facing platforms and distributed systems, including "
+    "Engineering leader with **11 years** in customer-facing platforms and distributed systems, including "
     "**4+ years managing teams** while staying hands-on in architecture. Lead **8 engineers** at Jazzx.ai (grown from 2) "
     "and previously led a **7-engineer** web and mobile team, owning hiring, performance, promotions, delivery and "
     "production reliability. Known for raising team speed and quality together: **daily zero-downtime releases**, "
