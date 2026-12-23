@@ -12,7 +12,7 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "Engineering leader with **10+ years** building customer-facing platforms and distributed systems, "
+    "Engineering leader with **11 years** building customer-facing platforms and distributed systems, "
     "including **4+ years leading teams** with full people-management responsibility. Currently lead a team of "
     "**8 engineers** at Jazzx.ai (grown from 2), owning hiring, performance, career growth, architecture and delivery. "
     "Track record of team outcomes: **3 engineers promoted to senior**, **99.99% uptime** at 50K+ DAU, "

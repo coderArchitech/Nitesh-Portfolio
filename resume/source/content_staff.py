@@ -5,7 +5,7 @@ from content import NAME, CONTACT, EDUCATION
 HEADLINE = "Staff Software Engineer / Tech Lead Manager | Platform Architecture, Distributed Systems & AI"
 
 SUMMARY = (
-    "Staff-level engineer and tech lead manager with **10+ years** designing and shipping customer-facing platforms "
+    "Staff-level engineer and tech lead manager with **11 years** designing and shipping customer-facing platforms "
     "and distributed systems. Own architecture end to end, from React/TypeScript front ends and BFF services to "
     "event-driven backends on AWS, while leading teams of up to **8 engineers**. Recent work: a **RAG platform** over "
     "**150,000 documents**, **daily zero-downtime releases**, **~40% faster PR turnaround** through AI-assisted "

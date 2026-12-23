@@ -45,7 +45,7 @@ You should be able to explain each of these in an interview. All of them come fr
 
 | Number | Where it appears | Source |
 |---|---|---|
-| 10+ years experience, 4+ years managing teams | Summary | Résumé dates (2016 →; leading teams since Jan 2022) |
+| 11 years experience, 4+ years managing teams | Summary | Résumé dates (2016 →; leading teams since Jan 2022) |
 | Team grown 2 → 8 engineers | Summary, Key Impact, Jazzx.ai | Original résumé |
 | 7-engineer team; 3 promoted to senior | Summary, Key Impact, Hella | Original résumé |
 | 99.99% uptime, 50K+ DAU, Lighthouse 95+ | Summary, Key Impact, Hella | Original résumé |
